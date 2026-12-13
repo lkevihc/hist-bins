@@ -1,0 +1,17 @@
+[package]
+name = "hist-bins"
+version = "0.1.0"
+edition = "2021"
+authors = ["Logan Bishop"]
+license = "MIT"
+description = "Fixed-width integer histogram builder"
+
+[lib]
+name = "hist"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hist"
+path = "src/main.rs"
+
+[dependencies]
